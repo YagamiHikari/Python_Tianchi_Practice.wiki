@@ -7,122 +7,141 @@ Python入门(上)
 
 # 变量、运算符与数据类型
 ## 1. 注释
-单行注释#
+单行注释 #
+
 多行注释''' '''
 
-##2. 运算符
-###算术运算符：
+## 2. 运算符
+###  算术运算符：
 加 1 + 1
+
 减 1 - 1
+
 乘 1 * 1
+
 除 1/4
 
 
 整除 13 // 3 = 4
+
 求余 10 % 3 = 1
+
 求幂 2 ** 3 = 8
 
-###比较运算符：
->
->=
+### 比较运算符
+
+`>
+`>=
 <
 <=
 ==等于
 !=不等于
 
 
-###逻辑运算符：
+### 逻辑运算符：
 and与
+
 or或
+
 not非
 
-###位运算符：
+### 位运算符：
 ~ 按位与
-& 按位与
-^ 按位或
-` 按位异或
-<< 左移
->> 右移
 
-###例子：
-print(bin(4))  # 0b100
+& 按位与
+
+^ 按位或
+
+` 按位异或
+
+<< 左移
+
+`>> 右移
+
+### 例子：
+`print(bin(4))  # 0b100
 print(bin(5))  # 0b101
 print(bin(~4), ~4)  # -0b101 -5
 print(bin(4 & 5), 4 & 5)  # 0b100 4
 print(bin(4 | 5), 4 | 5)  # 0b101 5
 print(bin(4 ^ 5), 4 ^ 5)  # 0b1 1
 print(bin(4 << 2), 4 << 2)  # 0b10000 16
-print(bin(4 >> 2), 4 >> 2)  # 0b1 1
+print(bin(4 >> 2), 4 >> 2)  # 0b1 1`
 
 ###三元运算符：
 
 例子：
 
-x, y = 4, 5
-if x < y:
-    small = x
-else:
-    small = y
+`x, y = 4, 5`
+`if x < y:`
+    `small = x`
+`else:`
+    `small = y`
 
-print(small)  
+`print(small)  `
 
 
 上述可以简化为：
-x, y = 4, 5
-**small = x if x < y else y**
-print(small)  
+
+`x, y = 4, 5`
+`**small = x if x < y else y**`
+`print(small) ` 
 
 备注：三元运算符：if组合
 
-其他运算符：
+### 其他运算符：
 in 存在
+
 not in 不存在
+
 is 是
+
 not is 不是
 
 
-
-if 'A' in letters
-'A' in ['A','B','C']
-"hello" is "hello"
-"hello" not is "hello"
+例子：
+`if 'A' in letters`
+`'A' in ['A','B','C']`
+`"hello" is "hello"`
+`"hello" not is "hello"`
 
 例子：比较的两个变量均指向不可变类型
-a="hello"
-b="hello"
-print (a is b,a==b)#T T
-print (a is not b,a!=b) #F F
+`a="hello"`
+`b="hello"`
+`print (a is b,a==b)#T T`
+`print (a is not b,a!=b) #F F`
 
 ###重要
 例子：比较的两个变量均指向可变类型
-a = ["hello"]
-b = ["hello"]
-print(a is b, a == b)  # F T
-print(a is not b, a != b)  # T F
+`a = ["hello"]`
+`b = ["hello"]`
+`print(a is b, a == b)  # F T`
+`print(a is not b, a != b)  # T F`
 
 ###注意：
 
-is, is not 对比的是两个变量的内存地址
-==, != 对比的是两个变量的值
-比较的两个变量，指向的都是地址不可变的类型（str等），那么is，is not 和 ==，！= 是完全等价的。
-对比的两个变量，指向的是地址可变的类型（list，dict，tuple等），则两者是有区别的。
+> 1. * is, is not 对比的是两个变量的内存地址
+> 1. * ==, != 对比的是两个变量的值
+> 1. * 比较的两个变量，指向的都是地址不可变的类型（str等），那么is，is not 和 ==，！= 是完全等价的。
+> 1. * 对比的两个变量，指向的是地址可变的类型（list，dict，tuple等），则两者是有区别的。
 
 
 ###优先级：
-运算符	描述
-**	指数（最高优先级）
-~+-	按位翻转，一元加号和减号
-* / % //	乘，除，取模和取整除）
-+ -	加法减法
->> <<	右移，左移运算符
-&	位‘AND’
-^|	位运算符
-<=<>>=	比较运算符
-<>==!=	等于运算符
-=%=/=//=-=+==*=	赋值运算符
-is is not	身份运算符
-in not in	成员运算符
-not and or	逻辑运算符
+> 运算符	描述
+
+> **	指数（最高优先级）
+> ~+-	按位翻转，一元加号和减号
+> * / % //	乘，除，取模和取整除）
+> + -	加法减法
+> >> <<	右移，左移运算符
+> &	位‘AND’
+> ^|	位运算符
+> <=<>>=	比较运算符
+> <>==!=	等于运算符
+> =%=/=//=-=+==*=	赋值运算符
+> is is not	身份运算符
+> in not in	成员运算符
+> not and or	逻辑运算符
 
 
 
