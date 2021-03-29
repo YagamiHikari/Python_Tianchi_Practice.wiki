@@ -200,6 +200,8 @@ int
 float
 bool
 
+### 整型
+
 例子：展示一个变量的类型
 a=1031
 print(a,type(a))
@@ -207,9 +209,45 @@ print(a,type(a))
 
 ### 特别：Python 里面万物皆对象（object），整型也不例外，只要是对象，就有相应的属性 （attributes） 和方法（methods）。
 
+例子：
 b = dir(int)
 print(b)
 
+结果：['__abs__', '__add__', '__and__', '__bool__', '__ceil__', '__class__', '__delattr__', '__dir__', '__divmod__', '__doc__', '__eq__', '__float__', '__floor__', '__floordiv__', '__format__', '__ge__', '__getattribute__', '__getnewargs__', '__gt__', '__hash__', '__index__', '__init__', '__init_subclass__', '__int__', '__invert__', '__le__', '__lshift__', '__lt__', '__mod__', '__mul__', '__ne__', '__neg__', '__new__', '__or__', '__pos__', '__pow__', '__radd__', '__rand__', '__rdivmod__', '__reduce__', '__reduce_ex__', '__repr__', '__rfloordiv__', '__rlshift__', '__rmod__', '__rmul__', '__ror__', '__round__', '__rpow__', '__rrshift__', '__rshift__', '__rsub__', '__rtruediv__', '__rxor__', '__setattr__', '__sizeof__', '__str__', '__sub__', '__subclasshook__', '__truediv__', '__trunc__', '__xor__', '**bit_length**', 'conjugate', 'denominator', 'from_bytes', 'imag', 'numerator', 'real', 'to_bytes']
+
+bit_length()用法举例：
+
+a = 1031
+
+print(bin(a))#0b10000000111
+
+print(a.bit_length())#11
+
+### 浮点数
+
+print(1, type(1))
+# 1 <class 'int'>
+
+print(1., type(1.))
+# 1.0 <class 'float'>
+
+a = 0.00000023
+b = 2.3e-7
+
+print(a)  # 2.3e-07
+print(b)  # 2.3e-07
+
+### 浮点数的小数点后n位：可以用 decimal 包里的 Decimal 对象和 getcontext() 方法来实现。
+
+import decimal
+
+from decimal import Decimal
+
+【例子】getcontext() 显示了 Decimal 对象的默认精度值是 28 位 (prec=28)。
+
+a = decimal.getcontext()
+
+print(a)
 
 
 
